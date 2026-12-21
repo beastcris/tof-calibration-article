@@ -1,0 +1,16 @@
+\begin{center}\begin{minipage}{\columnwidth}\centering
+\begin{tikzpicture}[x=0.702mm,y=0.158mm,font=\footnotesize]
+\foreach \y in {0,60,120,180,240,300}{
+\draw[ink!20] (0,\y)--(100,\y);
+\node[anchor=east,ink] at (0,\y) {\y};}
+\foreach \x in {0,20,40,60,80,100}
+\node[ink] at (\x,-18) {\x};
+\node[anchor=west,ink] at (-9,325) {Время, мс};
+\node[ink] at (50,-45) {Размер облака, тыс. точек};
+\input{figures/points}
+\node[focus] at (29,212) {Полный подсчёт};
+\node[plane] at (73,43) {Два этапа};
+\end{tikzpicture}
+\captionof{figure}{Медианное время выделения плоскости в зависимости от размера облака при $H=2400$ и $\tau=10$}
+\label{fig:speed}
+\end{minipage}\end{center}

@@ -1,0 +1,19 @@
+\begin{center}\begin{minipage}{\columnwidth}\centering
+\begin{tikzpicture}[x=5.1mm,y=1mm,font=\footnotesize]
+\foreach \x in {0,2,4,6,8,10}{
+\draw[ink!17] (\x,0)--(\x,39);
+\node[ink] at (\x,-3) {\x};}
+\foreach \y/\name/\a/\b in {35/Правый/9.872/5.398,27/Передний/7.881/3.990,19/Левый/7.572/3.565,11/Задний/6.280/3.328,3/Верхний/2.554/1.453}{
+\node[anchor=east] at (-0.12,\y) {\name};
+\draw[ink!55,line width=0.8pt] (\b,\y)--(\a,\y);
+\fill[focus] (\a,\y) circle[radius=0.94mm];
+\fill[plane] (\b,\y) ++(-0.74mm,-0.74mm) rectangle ++(1.48mm,1.48mm);}
+\node[ink] at (5,-8) {Доля расходящихся пар, \%};
+\fill[focus] (-2.5,44) circle[radius=0.94mm];
+\node[anchor=west] at (-2.15,44) {Без перепроверки};
+\fill[plane] (4.8,44) ++(-.74mm,-.74mm) rectangle ++(1.48mm,1.48mm);
+\node[anchor=west] at (5.15,44) {С перепроверкой};
+\end{tikzpicture}
+\captionof{figure}{Доля сильно расходящихся пар запусков по ракурсам при $\tau=10$}
+\label{fig:paired}
+\end{minipage}\end{center}
