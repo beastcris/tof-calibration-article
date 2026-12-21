@@ -4,7 +4,7 @@
 
 Статья о том, как оценка гипотез в методе RANSAC влияет на состав точек выделенной плоскости при повторной обработке одного снимка глубины. Основная серия включает 909 облаков из 187 съёмок. Время измерено на 91 облаке. Влияние прореживания исследовано на 54 облаках.
 
-[Сводные данные и пояснения к таблицам](data/) · [Сборки PDF в GitHub Actions](https://github.com/beastcris/tof-calibration-article/actions/workflows/build.yml)
+[Запустить пример на искусственном облаке](data/example/) · [Сводные данные и пояснения к таблицам](data/) · [Сборки PDF в GitHub Actions](https://github.com/beastcris/tof-calibration-article/actions/workflows/build.yml)
 
 ## Как получить PDF
 
